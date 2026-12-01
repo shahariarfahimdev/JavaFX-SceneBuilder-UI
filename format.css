@@ -1,0 +1,14 @@
+.label {
+    -fx-border-color: blue;
+
+    -fx-min-width: 50;
+    -fx-pref-width: 50;
+    -fx-max-width: 50;
+
+    -fx-min-height: 55;
+    -fx-pref-height: 55;
+    -fx-max-height: 55;
+
+    -fx-font-size: 16pt;
+    -fx-alignment: center;
+}

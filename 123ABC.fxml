@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.TilePane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="625.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1">
+
+    <children>
+
+        <Label layoutX="228.0" layoutY="26.0" text="ABC-123">
+
+            <font>
+                <Font size="50.0" />
+            </font>
+
+        </Label>
+
+        <TilePane layoutX="43.0" layoutY="100.0" prefColumns="10" prefTileHeight="55.0" prefTileWidth="50.0" stylesheets="@format.css">
+
+            <children>
+
+                <Label text="1" />
+                <Label text="2" />
+                <Label text="3" />
+                <Label text="4" />
+                <Label text="5" />
+                <Label text="6" />
+                <Label text="7" />
+                <Label text="8" />
+                <Label text="9" />
+                <Label text="10" />
+
+                <Label text="11" />
+                <Label text="12" />
+                <Label text="13" />
+                <Label text="14" />
+                <Label text="15" />
+                <Label text="16" />
+                <Label text="17" />
+                <Label text="18" />
+                <Label text="19" />
+                <Label text="20" />
+
+                <Label text="21" />
+                <Label text="22" />
+                <Label text="23" />
+                <Label text="24" />
+                <Label text="25" />
+                <Label text="A" />
+                <Label text="B" />
+                <Label text="C" />
+                <Label text="D" />
+                <Label text="E" />
+
+                <Label text="F" />
+                <Label text="G" />
+                <Label text="H" />
+                <Label text="I" />
+                <Label text="J" />
+                <Label text="K" />
+                <Label text="L" />
+                <Label text="M" />
+                <Label text="N" />
+                <Label text="O" />
+
+                <Label text="P" />
+                <Label text="Q" />
+                <Label text="R" />
+                <Label text="S" />
+                <Label text="T" />
+                <Label text="U" />
+                <Label text="V" />
+                <Label text="W" />
+                <Label text="X" />
+                <Label text="Y" />
+
+                <Label text="Z" />
+                <Label text="a" />
+                <Label text="b" />
+                <Label text="c" />
+                <Label text="d" />
+                <Label text="e" />
+                <Label text="f" />
+                <Label text="g" />
+                <Label text="h" />
+                <Label text="i" />
+
+                <Label text="j" />
+                <Label text="k" />
+                <Label text="l" />
+                <Label text="m" />
+                <Label text="n" />
+                <Label text="o" />
+                <Label text="p" />
+                <Label text="q" />
+                <Label text="r" />
+                <Label text="s" />
+
+                <Label text="t" />
+                <Label text="u" />
+                <Label text="v" />
+                <Label text="w" />
+                <Label text="x" />
+                <Label text="y" />
+                <Label text="z" />
+
+            </children>
+
+        </TilePane>
+
+        <Label layoutX="43.0" layoutY="565.0" prefWidth="160.0" text="Shahariar Fahim" />
+
+    </children>
+
+</AnchorPane>
