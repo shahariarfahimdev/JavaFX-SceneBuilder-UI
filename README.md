@@ -13,3 +13,9 @@ Open the FXML files in JavaFX Scene Builder. No standalone Java launcher is supp
 
 ## Browser product
 Open `index.html` to switch layouts, filter characters, adjust tile columns and inspect individual characters. Built with HTML, CSS and JavaScript; not a native JavaFX runtime.
+
+## Portfolio navigation
+
+**Applied development · Project 14 of 27.** FXML layout exercise with an interactive browser recreation.
+
+[Browse projects in recommended order](https://github.com/shahariarfahimdev/ShahariarFahimDev-Studio#project-index--recommended-viewing-order).
